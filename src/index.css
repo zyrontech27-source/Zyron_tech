@@ -21,7 +21,6 @@ body {
   margin: 0;
   padding: 0;
   overflow-x: hidden;
-  cursor: none; /* Hide default cursor */
 }
 
 /* Lenis Recommended CSS */
